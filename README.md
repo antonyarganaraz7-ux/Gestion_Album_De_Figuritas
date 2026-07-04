@@ -1,0 +1,1 @@
+# Gestion_Album_De_Figuritas
